@@ -1,6 +1,7 @@
 {
   "residences": {
     "alexandre-manceau-residence-etudiante-palaiseau": {
+      "disponibles": 1,
       "geo": {
         "adresse": "26 cours Pierre Vasseur 91120 Palaiseau",
         "code_postal": "91120",
@@ -16,6 +17,7 @@
       "ville": "Palaiseau"
     },
     "alexandre-manceau-residence-jeunes-actifs-palaiseau": {
+      "disponibles": 1,
       "geo": {
         "adresse": "26 cours Pierre Vasseur 91120 Palaiseau",
         "code_postal": "91120",
@@ -95,6 +97,7 @@
       "ville": "Vincennes"
     },
     "bernard-barataud-residence-etudiante-evry-courcouronnes": {
+      "disponibles": 1,
       "geo": {
         "adresse": "22, rue Henri Auguste Desbruères 91000 Evry-Courcouronnes",
         "code_postal": "91000",
@@ -174,6 +177,7 @@
       "ville": "Vélizy-Villacoublay"
     },
     "campuseo-residence-jeunes-actifs-velizy-villacoublay": {
+      "disponibles": 1,
       "geo": {
         "adresse": "12, rue des Frères Caudron 78140 Vélizy-Villacoublay",
         "code_postal": "78140",
@@ -253,6 +257,7 @@
       "ville": "Paris"
     },
     "claudie-haignere-palaiseau": {
+      "disponibles": 6,
       "geo": {
         "adresse": "2 place Rose Dieng-Kuntz 91120 Palaiseau",
         "code_postal": "91120",
@@ -316,6 +321,7 @@
       "ville": "Palaiseau"
     },
     "etudiant-bezons": {
+      "disponibles": 1,
       "geo": {
         "adresse": "43-47 avenue Gabriel Péri 95870 Bezons",
         "code_postal": "95870",
@@ -475,6 +481,7 @@
       "ville": "Mantes-la-Ville"
     },
     "jazz-residence-jeunes-actifs-mantes-la-ville": {
+      "disponibles": 2,
       "geo": {
         "adresse": "1, rue Edith Piaf 78711 Mantes-la-Ville",
         "code_postal": "78711",
@@ -522,6 +529,7 @@
       "ville": "Saint-Mandé"
     },
     "jean-zay-residence-jeunes-actifs-cesson": {
+      "disponibles": 1,
       "geo": {
         "adresse": "2, rue de la Plaine 77240 Cesson",
         "code_postal": "77240",
@@ -825,6 +833,7 @@
       "ville": "Noisiel"
     },
     "pierre-gilles-de-gennes-residence-etudiante-villejuif": {
+      "disponibles": 1,
       "geo": {
         "adresse": "14, rue Carnot 94800 Villejuif",
         "code_postal": "94800",
@@ -840,6 +849,7 @@
       "ville": "Villejuif"
     },
     "pierrefitte-sur-seine": {
+      "disponibles": 1,
       "geo": {
         "adresse": "9 avenue Lénine 93380 Pierrefitte-sur-Seine",
         "code_postal": "93380",
@@ -951,6 +961,7 @@
       "ville": "Eaubonne"
     },
     "residence-etudiante-george-sand-saint-denis": {
+      "disponibles": 1,
       "geo": {
         "adresse": "59, rue George Sand 93200 Saint-Denis",
         "code_postal": "93200",
@@ -1014,6 +1025,7 @@
       "ville": "Voisins-le-Bretonneux"
     },
     "residence-etudiante-larose-gennevilliers": {
+      "disponibles": 1,
       "geo": {
         "adresse": "111, boulevard Camélinat 92230 Gennevilliers",
         "code_postal": "92230",
@@ -1109,6 +1121,7 @@
       "ville": "Cergy-Pontoise"
     },
     "residence-etudiante-poseidon-cergy-pontoise": {
+      "disponibles": 1,
       "geo": {
         "adresse": "25, boulevard de l'Oise 95000 Cergy-Pontoise",
         "code_postal": "95000",
