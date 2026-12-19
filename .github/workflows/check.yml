@@ -1,0 +1,62 @@
+name: Check ARPEJ
+
+on:
+  schedule:
+    # Every 15 minutes (UTC), avoiding minute 0, when GitHub's scheduler is most loaded.
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never run two checks at once: a new run waits for the one in progress instead of cancelling it.
+concurrency:
+  group: check-arpej
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Check out the branch tip, not the commit the run was created on: a run that waited
+      # for a previous one must start from the state.json that run just pushed.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check residences
+        env:
+          PYTHONUNBUFFERED: "1" # keep stdout and stderr lines in order in the log
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PRIM_API_KEY: ${{ secrets.PRIM_API_KEY }}
+          PRIX_MAX: ${{ vars.PRIX_MAX }}
+          DISTANCE_MAX_TRAVAIL_KM: ${{ vars.DISTANCE_MAX_TRAVAIL_KM }}
+          FILTRE_VILLES: ${{ vars.FILTRE_VILLES }}
+          FILTRE_REGION: ${{ vars.FILTRE_REGION }}
+        run: python check_arpej.py
+
+      # Also runs when the previous step failed (the script saves state.json before
+      # exiting 1 on a Telegram error), but not when the run was cancelled.
+      - name: Commit state.json if it changed
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -z "$(git status --porcelain -- state.json)" ]; then
+            echo "state.json unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git commit -m "Update state.json"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

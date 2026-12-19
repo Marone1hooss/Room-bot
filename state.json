@@ -1,0 +1,1416 @@
+{
+  "residences": {
+    "alexandre-manceau-residence-etudiante-palaiseau": {
+      "geo": {
+        "adresse": "26 cours Pierre Vasseur 91120 Palaiseau",
+        "code_postal": "91120",
+        "essais": 1,
+        "lat": 48.713114,
+        "lon": 2.201913,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Alexandre Manceau (partie Pour Etudiants)",
+      "prix": 384,
+      "url": "https://www.arpej.fr/fr/residence/alexandre-manceau-residence-etudiante-palaiseau/",
+      "ville": "Palaiseau"
+    },
+    "alexandre-manceau-residence-jeunes-actifs-palaiseau": {
+      "geo": {
+        "adresse": "26 cours Pierre Vasseur 91120 Palaiseau",
+        "code_postal": "91120",
+        "essais": 1,
+        "lat": 48.713114,
+        "lon": 2.201913,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Alexandre Manceau (partie Pour Jeunes Actifs)",
+      "prix": 478,
+      "url": "https://www.arpej.fr/fr/residence/alexandre-manceau-residence-jeunes-actifs-palaiseau/",
+      "ville": "Palaiseau"
+    },
+    "alfred-sisley-residence-etudiante-le-port-marly": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "39, avenue de Saint-Germain 78560 Le Port-Marly",
+        "code_postal": "78560",
+        "essais": 1,
+        "lat": 48.8840416,
+        "lon": 2.1052650000000313,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Alfred Sisley",
+      "prix": 434,
+      "url": "https://www.arpej.fr/fr/residence/alfred-sisley-residence-etudiante-le-port-marly/",
+      "ville": "Le Port-Marly"
+    },
+    "alpha-residence-etudiante-aubervilliers": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "30, rue des Fillettes 93300 Aubervilliers",
+        "code_postal": "93300",
+        "essais": 1,
+        "lat": 48.910182,
+        "lon": 2.3663824000000204,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Alpha",
+      "prix": 447,
+      "url": "https://www.arpej.fr/fr/residence/alpha-residence-etudiante-aubervilliers/",
+      "ville": "Aubervilliers"
+    },
+    "andre-devambez-residence-etudiante-neuilly-plaisance": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "4, avenue Michel Debré 93360 Neuilly-Plaisance",
+        "code_postal": "93360",
+        "essais": 1,
+        "lat": 48.8531883,
+        "lon": 2.5200029,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "André Devambez",
+      "prix": 531,
+      "url": "https://www.arpej.fr/fr/residence/andre-devambez-residence-etudiante-neuilly-plaisance/",
+      "ville": "Neuilly-Plaisance"
+    },
+    "aubert-residence-etudiante-vincennes": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "78 avenue Aubert 94300 Vincennes",
+        "code_postal": "94300",
+        "essais": 1,
+        "lat": 48.8472622,
+        "lon": 2.4267534,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Aubert",
+      "prix": 464,
+      "url": "https://www.arpej.fr/fr/residence/aubert-residence-etudiante-vincennes/",
+      "ville": "Vincennes"
+    },
+    "bernard-barataud-residence-etudiante-evry-courcouronnes": {
+      "geo": {
+        "adresse": "22, rue Henri Auguste Desbruères 91000 Evry-Courcouronnes",
+        "code_postal": "91000",
+        "essais": 1,
+        "lat": 48.618353,
+        "lon": 2.451367,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Bernard Barataud",
+      "prix": 561,
+      "url": "https://www.arpej.fr/fr/residence/bernard-barataud-residence-etudiante-evry-courcouronnes/",
+      "ville": "Evry-Courcouronnes"
+    },
+    "berthelot-residence-chercheurs-meudon": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "30, avenue Marcelin Berthelot 92190 Meudon",
+        "code_postal": "92190",
+        "essais": 1,
+        "lat": 48.8106643,
+        "lon": 2.229,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Berthelot",
+      "prix": 605,
+      "url": "https://www.arpej.fr/fr/residence/berthelot-residence-chercheurs-meudon/",
+      "ville": "Meudon"
+    },
+    "bonneuil": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "Mail Salvador Allende 94380 Bonneuil-sur-Marne",
+        "code_postal": "94380",
+        "essais": 1,
+        "lat": 48.770431,
+        "lon": 2.480948,
+        "source": "api-adresse",
+        "statut": "ok"
+      },
+      "nom": "Bonneuil",
+      "prix": null,
+      "url": "https://www.arpej.fr/fr/residence/bonneuil/",
+      "ville": "Bonneuil-sur-Marne"
+    },
+    "camille-see-residence-etudiante-saint-denis": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "12, rue de la Confluence 93200 Saint-Denis",
+        "code_postal": "93200",
+        "essais": 1,
+        "lat": 48.9361469,
+        "lon": 2.3439992999999504,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Camille Sée",
+      "prix": 473,
+      "url": "https://www.arpej.fr/fr/residence/camille-see-residence-etudiante-saint-denis/",
+      "ville": "Saint-Denis"
+    },
+    "campuseo-partie-pour-etudiants-residence-etudiante-velizy-villacoublay": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "12, rue des Frères Caudron 78140 Vélizy-Villacoublay",
+        "code_postal": "78140",
+        "essais": 1,
+        "lat": 48.781156,
+        "lon": 2.2135526,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Campuséo (partie Pour Etudiants)",
+      "prix": 590,
+      "url": "https://www.arpej.fr/fr/residence/campuseo-partie-pour-etudiants-residence-etudiante-velizy-villacoublay/",
+      "ville": "Vélizy-Villacoublay"
+    },
+    "campuseo-residence-jeunes-actifs-velizy-villacoublay": {
+      "geo": {
+        "adresse": "12, rue des Frères Caudron 78140 Vélizy-Villacoublay",
+        "code_postal": "78140",
+        "essais": 1,
+        "lat": 48.781156,
+        "lon": 2.2135526,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Campuséo (partie Pour Jeunes Actifs)",
+      "prix": 620,
+      "url": "https://www.arpej.fr/fr/residence/campuseo-residence-jeunes-actifs-velizy-villacoublay/",
+      "ville": "Vélizy-Villacoublay"
+    },
+    "carmen-caron-residence-etudiante-aubervilliers": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "80, avenue de la République 93300 Aubervilliers",
+        "code_postal": "93300",
+        "essais": 1,
+        "lat": 48.9083763,
+        "lon": 2.3872528,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Carmen Caron (partie Pour Etudiants)",
+      "prix": 700,
+      "url": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/",
+      "ville": "Aubervilliers"
+    },
+    "carmen-caron-residence-jeunes-actifs-aubervilliers": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "80, avenue de la République 93300 Aubervilliers",
+        "code_postal": "93300",
+        "essais": 1,
+        "lat": 48.9083763,
+        "lon": 2.3872528,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Carmen Caron (partie Pour Jeunes Actifs)",
+      "prix": 652,
+      "url": "https://www.arpej.fr/fr/residence/carmen-caron-residence-jeunes-actifs-aubervilliers/",
+      "ville": "Aubervilliers"
+    },
+    "chanzy-residence-etudiante-nanterre": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "13, rue de Chanzy 92000 Nanterre",
+        "code_postal": "92000",
+        "essais": 1,
+        "lat": 48.8884063,
+        "lon": 2.1967481,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Chanzy",
+      "prix": 487,
+      "url": "https://www.arpej.fr/fr/residence/chanzy-residence-etudiante-nanterre/",
+      "ville": "Nanterre"
+    },
+    "cite-de-la-musique-residence-etudiante-paris": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "225, avenue Jean Jaurès 75019 Paris",
+        "code_postal": "75019",
+        "essais": 1,
+        "lat": 48.8894012,
+        "lon": 2.3941699,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Cité De La Musique",
+      "prix": 405,
+      "url": "https://www.arpej.fr/fr/residence/cite-de-la-musique-residence-etudiante-paris/",
+      "ville": "Paris"
+    },
+    "claudie-haignere-palaiseau": {
+      "geo": {
+        "adresse": "2 place Rose Dieng-Kuntz 91120 Palaiseau",
+        "code_postal": "91120",
+        "essais": 1,
+        "lat": 48.71218,
+        "lon": 2.2036614,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Claudie Haigneré",
+      "prix": 402,
+      "url": "https://www.arpej.fr/fr/residence/claudie-haignere-palaiseau/",
+      "ville": "Palaiseau"
+    },
+    "du-conservatoire-residence-etudiante-paris": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "8, avenue du Nouveau Conservatoire 75019 Paris",
+        "code_postal": "75019",
+        "essais": 1,
+        "lat": 48.8889478,
+        "lon": 2.3900593,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Du Conservatoire",
+      "prix": 586,
+      "url": "https://www.arpej.fr/fr/residence/du-conservatoire-residence-etudiante-paris/",
+      "ville": "Paris"
+    },
+    "du-parc-residence-etudiante-charenton-le-pont": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "15, rue du Séminaire de Conflans 94220 Charenton-le-Pont",
+        "code_postal": "94220",
+        "essais": 1,
+        "lat": 48.8219,
+        "lon": 2.4049992,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Du Parc",
+      "prix": 600,
+      "url": "https://www.arpej.fr/fr/residence/du-parc-residence-etudiante-charenton-le-pont/",
+      "ville": "Charenton-le-Pont"
+    },
+    "edgar-faure-residence-etudiante-palaiseau": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "21, rue Maximilien Robespierre 91120 Palaiseau",
+        "code_postal": "91120",
+        "essais": 1,
+        "lat": 48.7189606,
+        "lon": 2.2334009,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Edgar Faure",
+      "prix": 582,
+      "url": "https://www.arpej.fr/fr/residence/edgar-faure-residence-etudiante-palaiseau/",
+      "ville": "Palaiseau"
+    },
+    "etudiant-bezons": {
+      "geo": {
+        "adresse": "43-47 avenue Gabriel Péri 95870 Bezons",
+        "code_postal": "95870",
+        "essais": 1,
+        "lat": 48.9299321,
+        "lon": 2.212891,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Guy de Maupassant",
+      "prix": 492,
+      "url": "https://www.arpej.fr/fr/residence/etudiant-bezons/",
+      "ville": "Bezons"
+    },
+    "etudiant-cergy": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "203 rue des Chênes Bruns 95000 Cergy",
+        "code_postal": "95000",
+        "essais": 1,
+        "lat": 49.0418022,
+        "lon": 2.0712749,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Paul Cézanne",
+      "prix": 365,
+      "url": "https://www.arpej.fr/fr/residence/etudiant-cergy/",
+      "ville": "Cergy"
+    },
+    "etudiante-eole-paris": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "10-16 Allée Rose Dieng-Kuntz 75019 Paris",
+        "code_postal": "75019",
+        "essais": 1,
+        "lat": 48.8963076,
+        "lon": 2.371292,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Eole",
+      "prix": 415,
+      "url": "https://www.arpej.fr/fr/residence/etudiante-eole-paris/",
+      "ville": "Paris"
+    },
+    "etudiante-henri-krasucki-noisiel": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "35 Grande Allée du 12 Février 1934 77186 Noisiel",
+        "code_postal": "77186",
+        "essais": 1,
+        "lat": 48.8424864,
+        "lon": 2.6199867,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Henri Krasucki",
+      "prix": 443,
+      "url": "https://www.arpej.fr/fr/residence/etudiante-henri-krasucki-noisiel/",
+      "ville": "Noisiel"
+    },
+    "etudiante-pierre-vidal-naquet-saint-denis": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "63 avenue de Stalingrad 93200 Saint-Denis",
+        "code_postal": "93200",
+        "essais": 1,
+        "lat": 48.9491007,
+        "lon": 2.3818227,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Pierre Vidal-Naquet",
+      "prix": 439,
+      "url": "https://www.arpej.fr/fr/residence/etudiante-pierre-vidal-naquet-saint-denis/",
+      "ville": "Saint-Denis"
+    },
+    "etudiante-suresnes": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "12 rue Pasteur 92150 Suresnes",
+        "code_postal": "92150",
+        "essais": 1,
+        "lat": 48.861024,
+        "lon": 2.223059,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Louis Blériot",
+      "prix": 607,
+      "url": "https://www.arpej.fr/fr/residence/etudiante-suresnes/",
+      "ville": "Suresnes"
+    },
+    "eugene-chevreul-residence-etudiante-massy": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "27, avenue de la République 91300 Massy",
+        "code_postal": "91300",
+        "essais": 1,
+        "lat": 48.7334279,
+        "lon": 2.2962486,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Eugène Chevreul",
+      "prix": 563,
+      "url": "https://www.arpej.fr/fr/residence/eugene-chevreul-residence-etudiante-massy/",
+      "ville": "Massy"
+    },
+    "frida-kahlo-residence-etudiante-montreuil": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "9, place Jean Jaurès 93100 Montreuil",
+        "code_postal": "93100",
+        "essais": 1,
+        "lat": 48.8623314,
+        "lon": 2.4428696,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Frida Kahlo",
+      "prix": 559,
+      "url": "https://www.arpej.fr/fr/residence/frida-kahlo-residence-etudiante-montreuil/",
+      "ville": "Montreuil"
+    },
+    "jacques-henri-lartigue-residence-etudiante-courbevoie": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "3 avenue Léonard de Vinci 92400 Courbevoie",
+        "code_postal": "92400",
+        "essais": 1,
+        "lat": 48.8964832,
+        "lon": 2.2352423,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Jacques-Henri Lartigue",
+      "prix": 532,
+      "url": "https://www.arpej.fr/fr/residence/jacques-henri-lartigue-residence-etudiante-courbevoie/",
+      "ville": "Courbevoie"
+    },
+    "jazz-residence-etudiante-mantes-la-ville": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1, rue Edith Piaf 78711 Mantes-la-Ville",
+        "code_postal": "78711",
+        "essais": 1,
+        "lat": 48.986964,
+        "lon": 1.706287,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Jazz (partie Pour Etudiants)",
+      "prix": 391,
+      "url": "https://www.arpej.fr/fr/residence/jazz-residence-etudiante-mantes-la-ville/",
+      "ville": "Mantes-la-Ville"
+    },
+    "jazz-residence-jeunes-actifs-mantes-la-ville": {
+      "geo": {
+        "adresse": "1, rue Edith Piaf 78711 Mantes-la-Ville",
+        "code_postal": "78711",
+        "essais": 1,
+        "lat": 48.986964,
+        "lon": 1.706287,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Jazz (partie Pour Jeunes Actifs)",
+      "prix": 342,
+      "url": "https://www.arpej.fr/fr/residence/jazz-residence-jeunes-actifs-mantes-la-ville/",
+      "ville": "Mantes-la-Ville"
+    },
+    "jean-francois-deniau-residence-etudiante-noisy-le-sec": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "227, rue de Brément 93130 Noisy-le-Sec",
+        "code_postal": "93130",
+        "essais": 1,
+        "lat": 48.8871287,
+        "lon": 2.4709921,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Jean-François Deniau",
+      "prix": 484,
+      "url": "https://www.arpej.fr/fr/residence/jean-francois-deniau-residence-etudiante-noisy-le-sec/",
+      "ville": "Noisy-le-Sec"
+    },
+    "jean-paul-goude-residence-etudiante-saint-mande": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "2ter, avenue Pasteur 94160 Saint-Mandé",
+        "code_postal": "94160",
+        "essais": 1,
+        "lat": 48.843593,
+        "lon": 2.423515,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Jean-Paul Goude",
+      "prix": 510,
+      "url": "https://www.arpej.fr/fr/residence/jean-paul-goude-residence-etudiante-saint-mande/",
+      "ville": "Saint-Mandé"
+    },
+    "jean-zay-residence-jeunes-actifs-cesson": {
+      "geo": {
+        "adresse": "2, rue de la Plaine 77240 Cesson",
+        "code_postal": "77240",
+        "essais": 1,
+        "lat": 48.573101,
+        "lon": 2.6076958,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Jean Zay (partie Pour Jeunes Actifs)",
+      "prix": 628,
+      "url": "https://www.arpej.fr/fr/residence/jean-zay-residence-jeunes-actifs-cesson/",
+      "ville": "Cesson"
+    },
+    "jean-zayresidence-etudiante-cesson": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "2, rue de la Plaine 77240 Cesson",
+        "code_postal": "77240",
+        "essais": 1,
+        "lat": 48.573101,
+        "lon": 2.6076958,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Jean Zay (partie Pour Etudiants)",
+      "prix": 468,
+      "url": "https://www.arpej.fr/fr/residence/jean-zayresidence-etudiante-cesson/",
+      "ville": "Cesson"
+    },
+    "la-cerisaie-residence-jeunes-actifs-fresnes": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "13, rue Louise Bourgeois 94260 Fresnes",
+        "code_postal": "94260",
+        "essais": 1,
+        "lat": 48.7515668,
+        "lon": 2.3291388999999754,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "La Cerisaie",
+      "prix": 484,
+      "url": "https://www.arpej.fr/fr/residence/la-cerisaie-residence-jeunes-actifs-fresnes/",
+      "ville": "Fresnes"
+    },
+    "la-garenne-colombes": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "42 Boulevard de la République 92250 La Garenne-Colombes",
+        "code_postal": "92250",
+        "essais": 1,
+        "lat": 48.9063218,
+        "lon": 2.2502079,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Raymond Aron",
+      "prix": 433,
+      "url": "https://www.arpej.fr/fr/residence/la-garenne-colombes/",
+      "ville": "La Garenne-Colombes"
+    },
+    "le-rodrigue-residence-etudiante-montreuil": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "69 bis - 71, rue de la République 93100 Montreuil",
+        "code_postal": "93100",
+        "essais": 1,
+        "lat": 48.85222419999999,
+        "lon": 2.4169782999999825,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Le Rodrigue",
+      "prix": 578,
+      "url": "https://www.arpej.fr/fr/residence/le-rodrigue-residence-etudiante-montreuil/",
+      "ville": "Montreuil"
+    },
+    "les-bords-de-seine-residence-etudiante-alfortville": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "5, quai Blanqui 94140 Alfortville",
+        "code_postal": "94140",
+        "essais": 1,
+        "lat": 48.81243569999999,
+        "lon": 2.4111961999999494,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Les Bords De Seine",
+      "prix": 551,
+      "url": "https://www.arpej.fr/fr/residence/les-bords-de-seine-residence-etudiante-alfortville/",
+      "ville": "Alfortville"
+    },
+    "les-choux-de-creteil-residence-etudiante": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "2, boulevard Pablo Picasso 94000 Créteil",
+        "code_postal": "94000",
+        "essais": 1,
+        "lat": 48.7851202,
+        "lon": 2.4446232,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Les Choux",
+      "prix": 417,
+      "url": "https://www.arpej.fr/fr/residence/les-choux-de-creteil-residence-etudiante/",
+      "ville": "Créteil"
+    },
+    "louis-faure-dujarric-residence-jeunes-actifs-colombes": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "4-6, rue de Mantes 92700 Colombes",
+        "code_postal": "92700",
+        "essais": 1,
+        "lat": 48.9096606,
+        "lon": 2.2334657999999763,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Louis Faure-Dujarric",
+      "prix": 508,
+      "url": "https://www.arpej.fr/fr/residence/louis-faure-dujarric-residence-jeunes-actifs-colombes/",
+      "ville": "Colombes"
+    },
+    "michel-serres-le-luzard-residence-etudiante-noisiel": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1 ,cours des Roches 77186 Noisiel",
+        "code_postal": "77186",
+        "essais": 1,
+        "lat": 48.8466495,
+        "lon": 2.6143228999999337,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Michel Serres – Le Luzard (partie Pour Etudiants)",
+      "prix": 503,
+      "url": "https://www.arpej.fr/fr/residence/michel-serres-le-luzard-residence-etudiante-noisiel/",
+      "ville": "Noisiel"
+    },
+    "michel-serres-le-luzard-residence-jeunes-actifs-noisiel": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1 ,cours des Roches 77186 Noisiel",
+        "code_postal": "77186",
+        "essais": 1,
+        "lat": 48.8466495,
+        "lon": 2.6143228999999337,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Michel Serres – Le Luzard (partie Pour Jeunes Actifs)",
+      "prix": 485,
+      "url": "https://www.arpej.fr/fr/residence/michel-serres-le-luzard-residence-jeunes-actifs-noisiel/",
+      "ville": "Noisiel"
+    },
+    "millenium-residence-etudiante-velizy-villacoublay": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "9, place de l’Europe 78140 Vélizy-Villacoublay",
+        "code_postal": "78140",
+        "essais": 1,
+        "lat": 48.780084,
+        "lon": 2.205869,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Millénium (partie Pour Etudiants)",
+      "prix": 556,
+      "url": "https://www.arpej.fr/fr/residence/millenium-residence-etudiante-velizy-villacoublay/",
+      "ville": "Vélizy-Villacoublay"
+    },
+    "millenium-residence-jeunes-actifs-velizy-villacoublay": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "9, place de l’Europe 78140 Vélizy-Villacoublay",
+        "code_postal": "78140",
+        "essais": 1,
+        "lat": 48.780084,
+        "lon": 2.205869,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Millénium (partie Pour Jeunes Actifs)",
+      "prix": 483,
+      "url": "https://www.arpej.fr/fr/residence/millenium-residence-jeunes-actifs-velizy-villacoublay/",
+      "ville": "Vélizy-Villacoublay"
+    },
+    "neuilly-roule-residence-etudiante-neuilly-sur-seine": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "43, avenue du Roule 92200 Neuilly-sur-Seine",
+        "code_postal": "92200",
+        "essais": 1,
+        "lat": 48.8819887,
+        "lon": 2.2788085,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Neuilly-Roule",
+      "prix": 521,
+      "url": "https://www.arpej.fr/fr/residence/neuilly-roule-residence-etudiante-neuilly-sur-seine/",
+      "ville": "Neuilly-sur-Seine"
+    },
+    "nicolas-appert-residence-etudiante-ivry-sur-seine": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "81- 85, rue de Marat 94200 Ivry-sur-Seine",
+        "code_postal": "94200",
+        "essais": 1,
+        "lat": 48.8077303,
+        "lon": 2.3903374,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Nicolas Appert",
+      "prix": 492,
+      "url": "https://www.arpej.fr/fr/residence/nicolas-appert-residence-etudiante-ivry-sur-seine/",
+      "ville": "Ivry-sur-Seine"
+    },
+    "omega-residence-etudiante-aubervilliers": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "18, rue du Pilier 93300 Aubervilliers",
+        "code_postal": "93300",
+        "essais": 1,
+        "lat": 48.9089008,
+        "lon": 2.3696396000000277,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Oméga",
+      "prix": 438,
+      "url": "https://www.arpej.fr/fr/residence/omega-residence-etudiante-aubervilliers/",
+      "ville": "Aubervilliers"
+    },
+    "perronet-residence-etudiante-champs-sur-marne": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "23-25, avenue Ampère 77420 Champs-sur-Marne",
+        "code_postal": "77420",
+        "essais": 1,
+        "lat": 48.8415556,
+        "lon": 2.5841019,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Perronet",
+      "prix": 378,
+      "url": "https://www.arpej.fr/fr/residence/perronet-residence-etudiante-champs-sur-marne/",
+      "ville": "Champs-sur-Marne"
+    },
+    "philippe-auguste-residence-jeunes-actifs-vincennes": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "49-51, rue Jean Moulin 94300 Vincennes",
+        "code_postal": "94300",
+        "essais": 1,
+        "lat": 48.8460399,
+        "lon": 2.429200700000024,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Philippe Auguste",
+      "prix": 502,
+      "url": "https://www.arpej.fr/fr/residence/philippe-auguste-residence-jeunes-actifs-vincennes/",
+      "ville": "Vincennes"
+    },
+    "pierre-bourdieu-residence-etudiante-bonneuil-sur-marne": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "2, carrefour du Général de Gaulle 94380 Bonneuil-sur-Marne",
+        "code_postal": "94380",
+        "essais": 1,
+        "lat": 48.768746,
+        "lon": 2.486472,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Pierre Bourdieu",
+      "prix": 435,
+      "url": "https://www.arpej.fr/fr/residence/pierre-bourdieu-residence-etudiante-bonneuil-sur-marne/",
+      "ville": "Bonneuil-sur-Marne"
+    },
+    "pierre-gilles-de-gennes-residence-etudiante-noisiel": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "4, allée Buissonnière 77186 Noisiel",
+        "code_postal": "77186",
+        "essais": 1,
+        "lat": 48.8431677,
+        "lon": 2.6221603,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Pierre-gilles De Gennes – Noisiel",
+      "prix": 467,
+      "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-noisiel/",
+      "ville": "Noisiel"
+    },
+    "pierre-gilles-de-gennes-residence-etudiante-villejuif": {
+      "geo": {
+        "adresse": "14, rue Carnot 94800 Villejuif",
+        "code_postal": "94800",
+        "essais": 1,
+        "lat": 48.7987934,
+        "lon": 2.3563838,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Pierre-gilles De Gennes – Villejuif",
+      "prix": 614,
+      "url": "https://www.arpej.fr/fr/residence/pierre-gilles-de-gennes-residence-etudiante-villejuif/",
+      "ville": "Villejuif"
+    },
+    "pierrefitte-sur-seine": {
+      "geo": {
+        "adresse": "9 avenue Lénine 93380 Pierrefitte-sur-Seine",
+        "code_postal": "93380",
+        "essais": 1,
+        "lat": 48.96772037636,
+        "lon": 2.3646482509548,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Julie Potier",
+      "prix": 445,
+      "url": "https://www.arpej.fr/fr/residence/pierrefitte-sur-seine/",
+      "ville": "Pierrefitte-sur-Seine"
+    },
+    "porte-ditalie-residence-etudiante-le-kremlin-bicetre": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "21-23, rue Pasteur 94270 Le Kremlin-Bicêtre",
+        "code_postal": "94270",
+        "essais": 1,
+        "lat": 48.8155746,
+        "lon": 2.3634985,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Porte D’Italie",
+      "prix": 597,
+      "url": "https://www.arpej.fr/fr/residence/porte-ditalie-residence-etudiante-le-kremlin-bicetre/",
+      "ville": "Le Kremlin-Bicêtre"
+    },
+    "renon-residence-etudiante-vincennes": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1 bis, rue Renon 94300 Vincennes",
+        "code_postal": "94300",
+        "essais": 1,
+        "lat": 48.8464864,
+        "lon": 2.4243929,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Renon",
+      "prix": 425,
+      "url": "https://www.arpej.fr/fr/residence/renon-residence-etudiante-vincennes/",
+      "ville": "Vincennes"
+    },
+    "residence-etudiante-ampere-champs-sur-marne": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1-3, avenue Ampère 77420 Champs-sur-Marne",
+        "code_postal": "77420",
+        "essais": 1,
+        "lat": 48.84485859999999,
+        "lon": 2.583564499999966,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Ampère",
+      "prix": 444,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-ampere-champs-sur-marne/",
+      "ville": "Champs-sur-Marne"
+    },
+    "residence-etudiante-andre-dunoyer-segonzac-guyancourt": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "7ter, boulevard d'Alembert 78280 Guyancourt",
+        "code_postal": "78280",
+        "essais": 1,
+        "lat": 48.7788217,
+        "lon": 2.0452042,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "André Dunoyer de Segonzac",
+      "prix": 441,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-andre-dunoyer-segonzac-guyancourt/",
+      "ville": "Guyancourt"
+    },
+    "residence-etudiante-baudin-gennevilliers": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1, rue Félicie 92230 Gennevilliers",
+        "code_postal": "92230",
+        "essais": 1,
+        "lat": 48.9328451,
+        "lon": 2.2970643,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Baudin",
+      "prix": 558,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-baudin-gennevilliers/",
+      "ville": "Gennevilliers"
+    },
+    "residence-etudiante-george-sand-eaubonne": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "90 Chaussée Jules César 95600 Eaubonne",
+        "code_postal": "95600",
+        "essais": 1,
+        "lat": 48.985043,
+        "lon": 2.2714957,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "George Sand",
+      "prix": 540,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-george-sand-eaubonne/",
+      "ville": "Eaubonne"
+    },
+    "residence-etudiante-george-sand-saint-denis": {
+      "geo": {
+        "adresse": "59, rue George Sand 93200 Saint-Denis",
+        "code_postal": "93200",
+        "essais": 1,
+        "lat": 48.914199,
+        "lon": 2.3651312,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "George Sand",
+      "prix": 531,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-george-sand-saint-denis/",
+      "ville": "Saint-Denis"
+    },
+    "residence-etudiante-georges-melies-montreuil": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "43 Avenue Faidherbe 93100 Montreuil",
+        "code_postal": "93100",
+        "essais": 1,
+        "lat": 48.8663168,
+        "lon": 2.4391339,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Georges Méliès",
+      "prix": 529,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-georges-melies-montreuil/",
+      "ville": "Montreuil"
+    },
+    "residence-etudiante-henri-langlois-bois-darcy": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "13, rue Jacques Tati 78390 Bois d'Arcy",
+        "code_postal": "78390",
+        "essais": 1,
+        "lat": 48.8020216,
+        "lon": 2.0104077,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Henri Langlois",
+      "prix": 480,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-henri-langlois-bois-darcy/",
+      "ville": "Bois d'Arcy"
+    },
+    "residence-etudiante-la-cybele-voisins-le-bretonneux": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "26, rue Robert Surcouf 78960 Voisins-le-Bretonneux",
+        "code_postal": "78960",
+        "essais": 1,
+        "lat": 48.7641125,
+        "lon": 2.0577276,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "La Cybèle (partie Pour Etudiants)",
+      "prix": 447,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-la-cybele-voisins-le-bretonneux/",
+      "ville": "Voisins-le-Bretonneux"
+    },
+    "residence-etudiante-larose-gennevilliers": {
+      "geo": {
+        "adresse": "111, boulevard Camélinat 92230 Gennevilliers",
+        "code_postal": "92230",
+        "essais": 1,
+        "lat": 48.9326935,
+        "lon": 2.3016341,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Larose",
+      "prix": 570,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-larose-gennevilliers/",
+      "ville": "Gennevilliers"
+    },
+    "residence-etudiante-meunier-champs-sur-marne": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "9bis, boulevard Copernic 77420 Champs-sur-Marne",
+        "code_postal": "77420",
+        "essais": 1,
+        "lat": 48.8414067,
+        "lon": 2.5854522,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Meunier",
+      "prix": 398,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-meunier-champs-sur-marne/",
+      "ville": "Champs-sur-Marne"
+    },
+    "residence-etudiante-nicolas-copernic-champs-sur-marne": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "15, avenue Blaise Pascal 77420 Champs-sur-Marne",
+        "code_postal": "77420",
+        "essais": 1,
+        "lat": 48.8406047,
+        "lon": 2.5899979,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Nicolas Copernic",
+      "prix": 437,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-nicolas-copernic-champs-sur-marne/",
+      "ville": "Champs-sur-Marne"
+    },
+    "residence-etudiante-palet-cergy": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "27 Boulevard de la Paix 95000 Cergy",
+        "code_postal": "95000",
+        "essais": 1,
+        "lat": 49.05264220459,
+        "lon": 2.0471431972601,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Palet",
+      "prix": 626,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-palet-cergy/",
+      "ville": "Cergy"
+    },
+    "residence-etudiante-paris-poissonnier": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1 Allée d'Andrézieux 75018 Paris",
+        "code_postal": "75018",
+        "essais": 1,
+        "lat": 48.892373,
+        "lon": 2.352686,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Danielle Casanova",
+      "prix": 413,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-paris-poissonnier/",
+      "ville": "Paris"
+    },
+    "residence-etudiante-paul-delouvrier-cergy-pontoise": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "22, boulevard de l'Oise 95000 Cergy-Pontoise",
+        "code_postal": "95000",
+        "essais": 1,
+        "lat": 49.043957,
+        "lon": 2.0712098,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Paul Delouvrier",
+      "prix": 450,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-paul-delouvrier-cergy-pontoise/",
+      "ville": "Cergy-Pontoise"
+    },
+    "residence-etudiante-poseidon-cergy-pontoise": {
+      "geo": {
+        "adresse": "25, boulevard de l'Oise 95000 Cergy-Pontoise",
+        "code_postal": "95000",
+        "essais": 1,
+        "lat": 49.0437315,
+        "lon": 2.0707287,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Poséidon",
+      "prix": 498,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-poseidon-cergy-pontoise/",
+      "ville": "Cergy-Pontoise"
+    },
+    "residence-etudiante-rosa-parks-eaubonne": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "109 rue du Général Leclerc 95600 Eaubonne",
+        "code_postal": "95600",
+        "essais": 1,
+        "lat": 48.9824828,
+        "lon": 2.271756,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Rosa Parks",
+      "prix": 564,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-rosa-parks-eaubonne/",
+      "ville": "Eaubonne"
+    },
+    "residence-etudiante-saint-mande": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1 rue Vallée 94160 Saint-Mandé",
+        "code_postal": "94160",
+        "essais": 1,
+        "lat": 48.8471095,
+        "lon": 2.4171535,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Pierre Grach",
+      "prix": 741,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-saint-mande/",
+      "ville": "Saint-Mandé"
+    },
+    "residence-etudiante-suresnes": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "50 Rue Rouget de Lisle, 92150 SURESNES",
+        "code_postal": "92150",
+        "essais": 1,
+        "lat": 48.8780015,
+        "lon": 2.232104,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Charles Frederick Worth",
+      "prix": 560,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiante-suresnes/",
+      "ville": "Suresnes"
+    },
+    "residence-etudiants-joinville-le-pont-les-nouveaux-ponts-arpej-2": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "4 bd de l’Europe 94340 JOINVILLE-LE-PONT",
+        "code_postal": "94340",
+        "essais": 1,
+        "lat": 48.8131617,
+        "lon": 2.4658878,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Les Nouveaux Ponts – Joinville Le Pont",
+      "prix": 450,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiants-joinville-le-pont-les-nouveaux-ponts-arpej-2/",
+      "ville": "Joinville-le-Pont"
+    },
+    "residence-etudiants-le-vesinet-medicis-arpej": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "18 bis Avenue Galliéni 78110 Le Vésinet",
+        "code_postal": "78110",
+        "essais": 1,
+        "lat": 48.889519,
+        "lon": 2.136986,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Médicis",
+      "prix": 425,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiants-le-vesinet-medicis-arpej/",
+      "ville": "Le Vésinet"
+    },
+    "residence-etudiants-paris-5eme-arrondissement-scipion-arpej": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "13 rue Scipion 75005 Paris",
+        "code_postal": "75005",
+        "essais": 1,
+        "lat": 48.8385895,
+        "lon": 2.3534131,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Scipion",
+      "prix": 369,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiants-paris-5eme-arrondissement-scipion-arpej/",
+      "ville": "Paris"
+    },
+    "residence-etudiants-saint-denis-mahsa-jina-amini-arpej": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1 mail Hedy Lamarr 93200 Saint-Denis",
+        "code_postal": "93200",
+        "essais": 1,
+        "lat": 48.924553,
+        "lon": 2.337804,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Mahsa Jina Amini",
+      "prix": 496,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiants-saint-denis-mahsa-jina-amini-arpej/",
+      "ville": "Saint-Denis"
+    },
+    "residence-etudiants-thais-arpej": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "3 rue d’Italie 94320 Thiais",
+        "code_postal": "94320",
+        "essais": 1,
+        "lat": 48.759611,
+        "lon": 2.3704765,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "La Belle Épine",
+      "prix": 437,
+      "url": "https://www.arpej.fr/fr/residence/residence-etudiants-thais-arpej/",
+      "ville": "Thiais"
+    },
+    "residence-jeunes-actifs-la-cybele-voisins-le-bretonneux": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "26, rue Robert Surcouf 78960 Voisins-le-Bretonneux",
+        "code_postal": "78960",
+        "essais": 1,
+        "lat": 48.7641125,
+        "lon": 2.0577276,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "La Cybèle (partie Pour Jeunes Actifs)",
+      "prix": 483,
+      "url": "https://www.arpej.fr/fr/residence/residence-jeunes-actifs-la-cybele-voisins-le-bretonneux/",
+      "ville": "Voisins-le-Bretonneux"
+    },
+    "saint-exupery-residence-jeunes-actifs-evry-courcouronnes": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "1, allée des Galants courts 91000 Evry-Courcouronnes",
+        "code_postal": "91000",
+        "essais": 1,
+        "lat": 48.6312189,
+        "lon": 2.4319154,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Saint-Exupéry",
+      "prix": 498,
+      "url": "https://www.arpej.fr/fr/residence/saint-exupery-residence-jeunes-actifs-evry-courcouronnes/",
+      "ville": "Evry-Courcouronnes"
+    },
+    "saint-mande-residence-etudiante-paris": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "3 rue des Vallées 94160 Saint-Mandé",
+        "code_postal": "94160",
+        "essais": 1,
+        "lat": 48.847084,
+        "lon": 2.4169127,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Juliette Drouet",
+      "prix": 710,
+      "url": "https://www.arpej.fr/fr/residence/saint-mande-residence-etudiante-paris/",
+      "ville": "Saint-Mandé"
+    },
+    "saint-ouen": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "9 avenue de la liberté 93400 Saint-Ouen",
+        "code_postal": "93400",
+        "essais": 1,
+        "lat": 48.9069422,
+        "lon": 2.323398,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Liberté Saint-Ouen",
+      "prix": 610,
+      "url": "https://www.arpej.fr/fr/residence/saint-ouen/",
+      "ville": "Saint-Ouen"
+    },
+    "simone-veil-residence-etudiante-neuilly-plaisance": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "2 chemin Tortu 93360 Neuilly-Plaisance",
+        "code_postal": "93360",
+        "essais": 1,
+        "lat": 48.8607717,
+        "lon": 2.5167715,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Simone Veil",
+      "prix": 603,
+      "url": "https://www.arpej.fr/fr/residence/simone-veil-residence-etudiante-neuilly-plaisance/",
+      "ville": "Neuilly-Plaisance"
+    },
+    "val-pompadour-residence-etudiante-valenton": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "35, rue Michelet 94460 Valenton",
+        "code_postal": "94460",
+        "essais": 1,
+        "lat": 48.763716,
+        "lon": 2.44789,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Val Pompadour",
+      "prix": 594,
+      "url": "https://www.arpej.fr/fr/residence/val-pompadour-residence-etudiante-valenton/",
+      "ville": "Valenton"
+    },
+    "victor-guerreau-residence-etudiante-velizy-villacoublay": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "5, rue Paul Dautier 78140 Vélizy-Villacoublay",
+        "code_postal": "78140",
+        "essais": 1,
+        "lat": 48.7809726,
+        "lon": 2.2120938,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Victor Guerreau",
+      "prix": 453,
+      "url": "https://www.arpej.fr/fr/residence/victor-guerreau-residence-etudiante-velizy-villacoublay/",
+      "ville": "Vélizy-Villacoublay"
+    },
+    "volti-residence-etudiante-cachan": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "34-36, avenue de la division Leclerc 94230 Cachan",
+        "code_postal": "94230",
+        "essais": 1,
+        "lat": 48.7876058,
+        "lon": 2.3303456,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Volti",
+      "prix": 442,
+      "url": "https://www.arpej.fr/fr/residence/volti-residence-etudiante-cachan/",
+      "ville": "Cachan"
+    },
+    "wangari-maathai-residence-etudiante-montreuil": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "62, rue Edouard Vaillant 93100 Montreuil",
+        "code_postal": "93100",
+        "essais": 1,
+        "lat": 48.8547408,
+        "lon": 2.432061,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Wangari Maathai (partie Pour Etudiants)",
+      "prix": 667,
+      "url": "https://www.arpej.fr/fr/residence/wangari-maathai-residence-etudiante-montreuil/",
+      "ville": "Montreuil"
+    },
+    "wangari-maathai-residence-jeunes-actifs-montreuil": {
+      "disponibles": 0,
+      "geo": {
+        "adresse": "62, rue Edouard Vaillant 93100 Montreuil",
+        "code_postal": "93100",
+        "essais": 1,
+        "lat": 48.8547408,
+        "lon": 2.432061,
+        "source": "jsonld",
+        "statut": "ok"
+      },
+      "nom": "Wangari Maathai (partie Pour Jeunes Actifs)",
+      "prix": 508,
+      "url": "https://www.arpej.fr/fr/residence/wangari-maathai-residence-jeunes-actifs-montreuil/",
+      "ville": "Montreuil"
+    }
+  },
+  "version": 1
+}

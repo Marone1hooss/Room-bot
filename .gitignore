@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# state.json is NOT ignored: the workflow commits it on purpose (it is the bot's memory).
