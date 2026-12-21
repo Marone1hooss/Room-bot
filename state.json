@@ -961,7 +961,7 @@
       "ville": "Eaubonne"
     },
     "residence-etudiante-george-sand-saint-denis": {
-      "disponibles": 1,
+      "disponibles": 0,
       "geo": {
         "adresse": "59, rue George Sand 93200 Saint-Denis",
         "code_postal": "93200",
