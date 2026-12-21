@@ -289,7 +289,7 @@
       "ville": "Paris"
     },
     "du-parc-residence-etudiante-charenton-le-pont": {
-      "disponibles": 0,
+      "disponibles": 1,
       "geo": {
         "adresse": "15, rue du Séminaire de Conflans 94220 Charenton-le-Pont",
         "code_postal": "94220",
