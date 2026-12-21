@@ -545,7 +545,7 @@
       "ville": "Cesson"
     },
     "jean-zayresidence-etudiante-cesson": {
-      "disponibles": 0,
+      "disponibles": 1,
       "geo": {
         "adresse": "2, rue de la Plaine 77240 Cesson",
         "code_postal": "77240",
