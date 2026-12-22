@@ -865,7 +865,7 @@
       "ville": "Pierrefitte-sur-Seine"
     },
     "porte-ditalie-residence-etudiante-le-kremlin-bicetre": {
-      "disponibles": 0,
+      "disponibles": 1,
       "geo": {
         "adresse": "21-23, rue Pasteur 94270 Le Kremlin-Bicêtre",
         "code_postal": "94270",
