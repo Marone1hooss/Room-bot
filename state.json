@@ -1345,7 +1345,7 @@
       "ville": "Neuilly-Plaisance"
     },
     "val-pompadour-residence-etudiante-valenton": {
-      "disponibles": 0,
+      "disponibles": 1,
       "geo": {
         "adresse": "35, rue Michelet 94460 Valenton",
         "code_postal": "94460",
