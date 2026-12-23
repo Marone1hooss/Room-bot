@@ -993,7 +993,7 @@
       "ville": "Montreuil"
     },
     "residence-etudiante-henri-langlois-bois-darcy": {
-      "disponibles": 0,
+      "disponibles": 1,
       "geo": {
         "adresse": "13, rue Jacques Tati 78390 Bois d'Arcy",
         "code_postal": "78390",
