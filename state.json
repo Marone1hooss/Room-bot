@@ -193,7 +193,7 @@
       "ville": "Vélizy-Villacoublay"
     },
     "carmen-caron-residence-etudiante-aubervilliers": {
-      "disponibles": 2,
+      "disponibles": 0,
       "geo": {
         "adresse": "80, avenue de la République 93300 Aubervilliers",
         "code_postal": "93300",
@@ -977,7 +977,7 @@
       "ville": "Saint-Denis"
     },
     "residence-etudiante-georges-melies-montreuil": {
-      "disponibles": 0,
+      "disponibles": 2,
       "geo": {
         "adresse": "43 Avenue Faidherbe 93100 Montreuil",
         "code_postal": "93100",
