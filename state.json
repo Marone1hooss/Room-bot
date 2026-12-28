@@ -449,7 +449,7 @@
       "ville": "Montreuil"
     },
     "jacques-henri-lartigue-residence-etudiante-courbevoie": {
-      "disponibles": 0,
+      "disponibles": 1,
       "geo": {
         "adresse": "3 avenue Léonard de Vinci 92400 Courbevoie",
         "code_postal": "92400",
@@ -577,7 +577,7 @@
       "ville": "Fresnes"
     },
     "la-garenne-colombes": {
-      "disponibles": 0,
+      "disponibles": 2,
       "geo": {
         "adresse": "42 Boulevard de la République 92250 La Garenne-Colombes",
         "code_postal": "92250",
