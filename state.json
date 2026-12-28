@@ -577,7 +577,7 @@
       "ville": "Fresnes"
     },
     "la-garenne-colombes": {
-      "disponibles": 2,
+      "disponibles": 0,
       "geo": {
         "adresse": "42 Boulevard de la République 92250 La Garenne-Colombes",
         "code_postal": "92250",
@@ -1249,7 +1249,7 @@
       "ville": "Saint-Denis"
     },
     "residence-etudiants-thais-arpej": {
-      "disponibles": 1,
+      "disponibles": 0,
       "geo": {
         "adresse": "3 rue d’Italie 94320 Thiais",
         "code_postal": "94320",
