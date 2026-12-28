@@ -1249,7 +1249,7 @@
       "ville": "Saint-Denis"
     },
     "residence-etudiants-thais-arpej": {
-      "disponibles": 0,
+      "disponibles": 1,
       "geo": {
         "adresse": "3 rue d’Italie 94320 Thiais",
         "code_postal": "94320",
