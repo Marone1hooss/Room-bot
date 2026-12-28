@@ -401,7 +401,7 @@
       "ville": "Saint-Denis"
     },
     "etudiante-suresnes": {
-      "disponibles": 0,
+      "disponibles": 1,
       "geo": {
         "adresse": "12 rue Pasteur 92150 Suresnes",
         "code_postal": "92150",
