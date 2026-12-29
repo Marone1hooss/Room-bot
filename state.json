@@ -1089,7 +1089,7 @@
       "ville": "Cergy"
     },
     "residence-etudiante-paris-poissonnier": {
-      "disponibles": 1,
+      "disponibles": 0,
       "geo": {
         "adresse": "1 Allée d'Andrézieux 75018 Paris",
         "code_postal": "75018",
