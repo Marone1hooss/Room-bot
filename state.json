@@ -177,7 +177,7 @@
       "ville": "Vélizy-Villacoublay"
     },
     "campuseo-residence-jeunes-actifs-velizy-villacoublay": {
-      "disponibles": 1,
+      "disponibles": 0,
       "geo": {
         "adresse": "12, rue des Frères Caudron 78140 Vélizy-Villacoublay",
         "code_postal": "78140",
@@ -833,7 +833,7 @@
       "ville": "Noisiel"
     },
     "pierre-gilles-de-gennes-residence-etudiante-villejuif": {
-      "disponibles": 1,
+      "disponibles": 0,
       "geo": {
         "adresse": "14, rue Carnot 94800 Villejuif",
         "code_postal": "94800",
