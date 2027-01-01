@@ -529,7 +529,7 @@
       "ville": "Saint-Mandé"
     },
     "jean-zay-residence-jeunes-actifs-cesson": {
-      "disponibles": 1,
+      "disponibles": 0,
       "geo": {
         "adresse": "2, rue de la Plaine 77240 Cesson",
         "code_postal": "77240",
@@ -977,7 +977,7 @@
       "ville": "Saint-Denis"
     },
     "residence-etudiante-georges-melies-montreuil": {
-      "disponibles": 2,
+      "disponibles": 1,
       "geo": {
         "adresse": "43 Avenue Faidherbe 93100 Montreuil",
         "code_postal": "93100",
@@ -1025,7 +1025,7 @@
       "ville": "Voisins-le-Bretonneux"
     },
     "residence-etudiante-larose-gennevilliers": {
-      "disponibles": 1,
+      "disponibles": 0,
       "geo": {
         "adresse": "111, boulevard Camélinat 92230 Gennevilliers",
         "code_postal": "92230",
