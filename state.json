@@ -1,7 +1,7 @@
 {
   "residences": {
     "alexandre-manceau-residence-etudiante-palaiseau": {
-      "disponibles": 1,
+      "disponibles": 0,
       "geo": {
         "adresse": "26 cours Pierre Vasseur 91120 Palaiseau",
         "code_postal": "91120",
@@ -17,7 +17,7 @@
       "ville": "Palaiseau"
     },
     "alexandre-manceau-residence-jeunes-actifs-palaiseau": {
-      "disponibles": 1,
+      "disponibles": 0,
       "geo": {
         "adresse": "26 cours Pierre Vasseur 91120 Palaiseau",
         "code_postal": "91120",
